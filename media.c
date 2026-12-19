@@ -5,6 +5,10 @@ int main(void) {
  	double x, soma = 0;
  	scanf("%d", &n);
 
+	if(n <= 0){
+		printf("Nenhum Valor\n");
+		return 1;
+	}
  	for (int i = 0; i < n; i++) {
  		scanf("%lf", &x);
  		soma += x;
