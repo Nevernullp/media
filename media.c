@@ -3,6 +3,7 @@
 int main(void) {
 	int n;
  	double x, soma = 0;
+	pritnf("Digite o numero de notas:\n");
  	scanf("%d", &n);
 
 	if(n <= 0){
@@ -14,6 +15,6 @@ int main(void) {
  		soma += x;
 	}
 
-	printf("Media: %.2f\n", soma / n);
+	printf("Media das %d notas é: %.2f\n", n, soma / n);
 	return 0;
 }
